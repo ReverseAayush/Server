@@ -1,0 +1,13 @@
+{
+  "name": "godot-websocket-server",
+  "version": "1.0.0",
+  "description": "Simple WebSocket server for a Godot multiplayer game.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
